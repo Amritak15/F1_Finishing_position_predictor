@@ -1,0 +1,25 @@
+Race,Country,Location,GridPosition,FinishPosition,PositionChange,Points,AverageLapTime,FastestLapTime,LapsCompleted
+Bahrain Grand Prix,Bahrain,Sakhir,2.0,4.0,-2.0,12.0,97.270368,94.09,57
+Saudi Arabian Grand Prix,Saudi Arabia,Jeddah,2.0,3.0,-1.0,16.0,94.101208,91.632,50
+Australian Grand Prix,Australia,Melbourne,4.0,2.0,2.0,19.0,83.262224,79.813,58
+Japanese Grand Prix,Japan,Suzuka,8.0,4.0,4.0,12.0,98.537588,95.044,53
+Chinese Grand Prix,China,Shanghai,6.0,4.0,2.0,12.0,106.020943,99.384,56
+Miami Grand Prix,United States,Miami,2.0,3.0,-1.0,15.0,94.780892,91.084,57
+Emilia Romagna Grand Prix,Italy,Imola,3.0,3.0,0.0,15.0,81.478857,79.935,63
+Monaco Grand Prix,Monaco,Monaco,1.0,1.0,0.0,25.0,109.32074,75.162,78
+Canadian Grand Prix,Canada,Montréal,11.0,19.0,-8.0,0.0,96.0827,86.012,41
+Spanish Grand Prix,Spain,Barcelona,5.0,5.0,0.0,10.0,80.650545,77.897,66
+Austrian Grand Prix,Austria,Spielberg,6.0,11.0,-5.0,0.0,72.251464,69.584,71
+British Grand Prix,United Kingdom,Silverstone,11.0,14.0,-3.0,0.0,97.794745,89.748,51
+Hungarian Grand Prix,Hungary,Budapest,6.0,4.0,2.0,12.0,84.309642,82.182,70
+Belgian Grand Prix,Belgium,Spa-Francorchamps,1.0,3.0,-2.0,15.0,109.217931,107.013,44
+Dutch Grand Prix,Netherlands,Zandvoort,6.0,3.0,3.0,15.0,75.985527,74.585,72
+Italian Grand Prix,Italy,Monza,4.0,1.0,3.0,25.0,84.542018,83.226,53
+Azerbaijan Grand Prix,Azerbaijan,Baku,1.0,2.0,-1.0,18.0,108.67784,107.067,51
+Singapore Grand Prix,Singapore,Marina Bay,9.0,5.0,4.0,10.0,98.629048,95.371,62
+United States Grand Prix,United States,Austin,4.0,1.0,3.0,25.0,99.808333,97.834,56
+Mexico City Grand Prix,Mexico,Mexico City,4.0,3.0,1.0,16.0,85.777281,78.336,71
+São Paulo Grand Prix,Brazil,São Paulo,6.0,5.0,1.0,10.0,88.651791,81.631,69
+Las Vegas Grand Prix,United States,Las Vegas,4.0,4.0,0.0,12.0,98.80504,95.674,50
+Qatar Grand Prix,Qatar,Lusail,5.0,2.0,3.0,18.0,93.575745,83.242,57
+Abu Dhabi Grand Prix,United Arab Emirates,Yas Island,19.0,3.0,16.0,15.0,90.089982,88.018,58
